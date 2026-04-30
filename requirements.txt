@@ -1,0 +1,2 @@
+# Used for OpenRouter's OpenAI-compatible API client.
+openai>=1.60.0
